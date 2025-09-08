@@ -1,0 +1,15 @@
+{
+  "appId": "com.gmail.sender.pro",
+  "productName": "Gmail Sender Pro",
+  "directories": {
+    "output": "dist"
+  },
+  "files": [
+    "main/**/*",
+    "renderer/build/**/*"
+  ],
+  "win": {
+    "target": "nsis",
+    "icon": "icon.ico"
+  }
+}
